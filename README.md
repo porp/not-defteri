@@ -2,6 +2,7 @@
 
 PHP ve SQLite ile yazılmış, kendi sunucunuzda çalışan basit bir not defteri.
 *A minimal self-hosted notepad built with PHP and SQLite.*
+(Erken sürüm, henüz test edilmedi)
 
 ## Özellikler
 - Not ekleme, düzenleme, silme ve arama
